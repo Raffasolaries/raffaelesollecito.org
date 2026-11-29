@@ -44,6 +44,10 @@
     "archive": {
       "title": "Archivio — Memories IT Company, SunTickets, BeOnMemories",
       "description": "Le iniziative imprenditoriali di Raffaele Sollecito prima dell'architettura cloud: la web agency Memories IT Company, la piattaforma di prenotazione SunTickets e la piattaforma memoriale BeOnMemories."
+    },
+    "legal": {
+      "title": "Note legali e privacy",
+      "description": "Note legali e informativa privacy del sito raffaelesollecito.org ai sensi della nLPD svizzera."
     }
   },
   "nav": {
@@ -57,6 +61,7 @@
     "documents": "Documenti",
     "contact": "Contatti",
     "archive": "Archivio",
+    "legal": "Note legali",
     "resume": "Curriculum"
   },
   "hero": {
@@ -99,6 +104,11 @@
     "work_cta": "Tutti gli incarichi",
     "trusted_title": "Carriera",
     "trusted_text": "In precedenza con PwC Luxembourg, Volkswagen Digital Solutions, ITnet e Tantosvago; indipendente dal 2025 e, dal 2026, attraverso la mia società di Zurigo, Kumokage GmbH.",
+    "kumokage_eyebrow": "Società di consulenza · Zurigo, Svizzera",
+    "kumokage_title": "Kumokage GmbH — la mia società di architettura cloud e sicurezza a Zurigo",
+    "kumokage_text": "Tutti i nuovi incarichi commerciali di architettura AWS, sicurezza, esercitazioni di failover reale e IA governata sono erogati tramite Kumokage GmbH (IDI CHE-257.027.078 MWST), con contratti B2B svizzeri diretti e assicurazione RC professionale IT attiva.",
+    "kumokage_cta": "Visita kumokage.com",
+    "kumokage_trust": "Sicurezza e profilo B2B svizzero",
     "beyond_title": "Oltre il cloud",
     "beyond_headline": "Autore, e una storia che non ho mai nascosto",
     "beyond_books_title": "Due libri",
@@ -107,7 +117,8 @@
     "beyond_case_text": "Accusato ingiustamente nel caso Meredith Kercher e assolto in via definitiva dalla Corte di Cassazione nel 2015. I fatti, la cronologia e gli atti giudiziari sono qui.",
     "cta_title": "Serve un principal architect?",
     "cta_text": "Seguo pochi incarichi alla volta — ownership dell'architettura, programmi di sicurezza, migrazioni di piattaforma, strumenti AI-native per gli sviluppatori.",
-    "cta_button": "Iniziamo a parlarne"
+    "cta_button": "Iniziamo a parlarne",
+    "cta_kumokage": "Visita Kumokage GmbH"
   },
   "about": {
     "title": "Chi sono",
@@ -162,7 +173,8 @@
       }
     },
     "personal_title": "La persona dietro il codice",
-    "personal_text": "Nato a Bari, cresciuto a Giovinazzo, formato a Perugia e Verona. Ho vissuto eventi che la maggior parte delle persone legge soltanto sui giornali; mi hanno insegnato la pazienza, il valore delle prove e il prezzo di restare dalla parte della verità. Porto la stessa determinazione nei sistemi che devono proteggere, scalare e durare."
+    "personal_text": "Nato a Bari, cresciuto a Giovinazzo, formato a Perugia e Verona. Ho vissuto eventi che la maggior parte delle persone legge soltanto sui giornali; mi hanno insegnato la pazienza, il valore delle prove e il prezzo di restare dalla parte della verità. Porto la stessa determinazione nei sistemi che devono proteggere, scalare e durare.",
+    "family_link": "Famiglia e amici di sempre a Giovinazzo"
   },
   "experience": {
     "title": "Esperienza",
@@ -342,9 +354,28 @@
     "whatsapp": "Scrivimi su WhatsApp",
     "location": "Sede",
     "location_value": "Zurigo, Svizzera · Clienti in Svizzera e in tutta Europa",
+    "languages": "Lingue di lavoro",
+    "languages_value": "Inglese e italiano (tedesco in studio)",
     "social": "Dove trovarmi online",
     "resume": "Curriculum stampabile (PDF)",
-    "availability": "Disponibile per nuovi incarichi tramite Kumokage GmbH."
+    "credly": "Credenziali AWS verificate (Credly)",
+    "availability": "Disponibile per nuovi incarichi tramite Kumokage GmbH"
+  },
+  "legal": {
+    "eyebrow": "Note legali e privacy",
+    "title": "Note legali e informativa privacy del sito",
+    "publisher_label": "Editore",
+    "business_label": "Società di consulenza",
+    "country": "Svizzera",
+    "contact_label": "Contatto",
+    "privacy_title": "Privacy su questo sito (nLPD svizzera)",
+    "privacy_1": "Questo sito non imposta cookie, non utilizza tracker di analisi o pubblicità di terze parti e non carica font o script esterni. La preferenza del tema scuro/chiaro resta salvata solo nel localStorage del browser e non lascia il dispositivo.",
+    "privacy_2": "Questo sito è distribuito tramite Amazon CloudFront (AWS), che tratta dati tecnici standard delle richieste (come indirizzo IP, data/ora e URL richiesto) per garantire distribuzione affidabile e protezione dagli abusi.",
+    "privacy_3": "Se contattate Raffaele Sollecito via e-mail o telefono, i vostri dati sono usati solo per rispondere e, se del caso, preparare o svolgere un incarico di consulenza tramite Kumokage GmbH (posta gestita su Google Workspace, con trasferimenti verso gli USA basati sullo Swiss–U.S. Data Privacy Framework e sulle Clausole Contrattuali Standard riconosciute dall'IFPDT ai sensi dell'art. 16 nLPD).",
+    "privacy_4": "Potete chiedere in ogni momento l'accesso, la rettifica o la cancellazione dei vostri dati personali scrivendo a",
+    "consulting_title": "Incarichi di consulenza commerciale",
+    "consulting_text": "Tutti gli incarichi di consulenza vengono contrattualizzati tramite Kumokage GmbH, Zurigo. Note legali societarie complete e informativa nLPD su",
+    "updated": "Ultimo aggiornamento: 29 novembre 2026"
   },
   "footer": {
     "tagline": "Principal Cloud Solutions Architect · Fondatore di Kumokage GmbH · Autore",

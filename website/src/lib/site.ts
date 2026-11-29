@@ -16,10 +16,19 @@ export const CONTACT = {
 
 /** The company Raffaele works through. */
 export const COMPANY = {
+  id: "https://kumokage.com/#organization",
   name: "Kumokage GmbH",
+  uid: "CHE-257.027.078 MWST",
+  registerNumber: "CH-020.4.093.816-5",
+  address: "c/o Enterprise Treuhand Partners GmbH, Schifflände 26, 8001 Zürich",
   url: "https://kumokage.com",
   linkedin: "https://www.linkedin.com/company/kumokage/",
 } as const;
+
+export const kumokageUrl = (locale: string, subPath = "") => {
+  const lang = isLocale(locale) ? locale : "en";
+  return subPath ? `${COMPANY.url}/${lang}/${subPath}` : `${COMPANY.url}/${lang}`;
+};
 
 /** Canonical route paths (no locale, with trailing slash). "" = home. */
 export const ROUTES = [
@@ -33,10 +42,11 @@ export const ROUTES = [
   "family/",
   "archive/",
   "contact/",
+  "legal/",
 ] as const;
 export type Route = (typeof ROUTES)[number];
 
-const OG_LOCALES: Record<string, string> = { en: "en_US", it: "it_IT", de: "de_DE" };
+const OG_LOCALES: Record<string, string> = { en: "en_US", it: "it_CH", de: "de_CH" };
 export const ogLocale = (locale: string) => OG_LOCALES[locale] ?? "en_US";
 
 export const localizedUrl = (locale: string, path: Route | string = "") =>

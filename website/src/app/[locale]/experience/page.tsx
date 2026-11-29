@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Section, SectionHeader } from "@/components/Section";
 import { JsonLd } from "@/components/JsonLd";
-import { pageMetadata, breadcrumbLd, RESUME_URL } from "@/lib/site";
+import { RESUME_URL, breadcrumbLd, kumokageUrl, pageMetadata } from "@/lib/site";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -30,6 +30,7 @@ export default async function ExperiencePage({
   setRequestLocale(locale);
   const t = await getTranslations("experience");
   const tn = await getTranslations("nav");
+  const studioUrl = kumokageUrl(locale);
 
   return (
     <Section className="pt-32">
@@ -40,13 +41,23 @@ export default async function ExperiencePage({
         subtitle={t("subtitle")}
       />
 
-      <a
-        href={RESUME_URL}
-        className="-mt-8 mb-12 inline-flex items-center gap-2 px-5 py-2.5 border border-border hover:border-accent/50 rounded-md text-sm font-medium transition-colors"
-      >
-        <svg className="w-4 h-4 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16" /></svg>
-        {t("resume_cta")}
-      </a>
+      <div className="-mt-8 mb-12 flex flex-wrap gap-3">
+        <a
+          href={RESUME_URL}
+          className="inline-flex items-center gap-2 px-5 py-2.5 border border-border hover:border-accent/50 rounded-md text-sm font-medium transition-colors"
+        >
+          <svg className="w-4 h-4 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16" /></svg>
+          {t("resume_cta")}
+        </a>
+        <a
+          href={studioUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-2 px-5 py-2.5 border border-accent/50 bg-accent/10 hover:bg-accent hover:text-background rounded-md text-sm font-medium transition-colors"
+        >
+          Kumokage GmbH ↗
+        </a>
+      </div>
 
       {/* Timeline */}
       <div className="relative">
@@ -77,7 +88,18 @@ export default async function ExperiencePage({
 
               {/* Content */}
               <h3 className="text-xl font-bold">
-                {t(`positions.${key}.company`)}
+                {key === "kumokage" ? (
+                  <a
+                    href={studioUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-accent transition-colors"
+                  >
+                    {t(`positions.${key}.company`)} ↗
+                  </a>
+                ) : (
+                  t(`positions.${key}.company`)
+                )}
               </h3>
               <p className="text-accent-light text-sm font-medium mt-1">
                 {t(`positions.${key}.role`)}

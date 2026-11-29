@@ -3,7 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import Link from "next/link";
 import { Section, SectionHeader } from "@/components/Section";
 import { JsonLd } from "@/components/JsonLd";
-import { pageMetadata, breadcrumbLd, localizedUrl, PERSON_ID, BUILD_DATE } from "@/lib/site";
+import { BUILD_DATE, COMPANY, PERSON_ID, breadcrumbLd, kumokageUrl, localizedUrl, pageMetadata } from "@/lib/site";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -16,6 +16,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
   setRequestLocale(locale);
   const t = await getTranslations("about");
   const tn = await getTranslations("nav");
+  const studioUrl = kumokageUrl(locale);
 
   const ld = {
     "@context": "https://schema.org",
@@ -34,7 +35,17 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
         <div className="grid lg:grid-cols-5 gap-12">
           <div className="lg:col-span-3 space-y-6">
             <p className="text-lg leading-relaxed">{t("bio_intro")}</p>
-            <p className="text-muted leading-relaxed">{t("bio_current")}</p>
+            <p className="text-muted leading-relaxed">
+              {t("bio_current")}{" "}
+              <a
+                href={studioUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-accent hover:text-accent-light font-medium"
+              >
+                {COMPANY.name} (kumokage.com) ↗
+              </a>
+            </p>
             <p className="text-muted leading-relaxed">{t("bio_personal")}</p>
 
             <aside className="mt-8 rounded-lg border border-border bg-surface p-6">
@@ -47,13 +58,16 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
           </div>
 
           <div className="lg:col-span-2 space-y-6">
-            <img
-              src="/images/raffaele-1.jpg"
-              alt="Raffaele Sollecito"
-              width={960}
-              height={960}
-              className="w-full rounded-lg border border-border object-cover aspect-[4/5]"
-            />
+            <picture>
+              <source srcSet="/images/raffaele-1.webp" type="image/webp" />
+              <img
+                src="/images/raffaele-1.jpg"
+                alt="Raffaele Sollecito"
+                width={960}
+                height={960}
+                className="w-full rounded-lg border border-border object-cover aspect-[4/5]"
+              />
+            </picture>
             <div className="bg-surface border border-border rounded-lg p-6 space-y-4">
               {(["engineering", "aws", "certs", "sme"] as const).map((key) => (
                 <div key={key} className="flex items-center justify-between">
@@ -83,19 +97,22 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
       <Section className="!py-12">
         <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
           {[
-            { src: "/images/raffaele-2.jpg", alt: "Raffaele Sollecito", w: 509, h: 521 },
-            { src: "/images/raffaele-3.jpg", alt: "Raffaele Sollecito — interview", w: 2560, h: 1706 },
-            { src: "/images/raffaele-4.jpg", alt: "Raffaele Sollecito", w: 1152, h: 2048 },
+            { webp: "/images/raffaele-2.webp", src: "/images/raffaele-2.jpg", alt: "Raffaele Sollecito", w: 509, h: 521 },
+            { webp: "/images/raffaele-3.webp", src: "/images/raffaele-3.jpg", alt: "Raffaele Sollecito — interview", w: 1280, h: 853 },
+            { webp: "/images/raffaele-4.webp", src: "/images/raffaele-4.jpg", alt: "Raffaele Sollecito", w: 960, h: 1707 },
           ].map((photo) => (
             <div key={photo.src} className="overflow-hidden rounded-lg border border-border">
-              <img
-                src={photo.src}
-                alt={photo.alt}
-                width={photo.w}
-                height={photo.h}
-                loading="lazy"
-                className="w-full aspect-[4/5] object-cover object-top hover:scale-105 transition-transform duration-500"
-              />
+              <picture>
+                <source srcSet={photo.webp} type="image/webp" />
+                <img
+                  src={photo.src}
+                  alt={photo.alt}
+                  width={photo.w}
+                  height={photo.h}
+                  loading="lazy"
+                  className="w-full aspect-[4/5] object-cover object-top hover:scale-105 transition-transform duration-500"
+                />
+              </picture>
             </div>
           ))}
         </div>
@@ -106,6 +123,9 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
         <div className="max-w-3xl">
           <h2 className="text-2xl font-bold mb-6">{t("personal_title")}</h2>
           <p className="text-muted leading-relaxed text-lg">{t("personal_text")}</p>
+          <Link href={`/${locale}/family/`} className="mt-6 inline-flex items-center text-sm text-accent hover:text-accent-light font-medium">
+            {t("family_link")} →
+          </Link>
         </div>
       </Section>
 

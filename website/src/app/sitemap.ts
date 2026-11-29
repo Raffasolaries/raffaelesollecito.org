@@ -15,6 +15,7 @@ const PRIORITY: Record<string, number> = {
   "documents/": 0.6,
   "archive/": 0.5,
   "family/": 0.4,
+  "legal/": 0.3,
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {

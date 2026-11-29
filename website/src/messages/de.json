@@ -44,6 +44,10 @@
     "archive": {
       "title": "Archiv — Memories IT Company, SunTickets, BeOnMemories",
       "description": "Die unternehmerischen Projekte von Raffaele Sollecito vor der Cloud-Architektur: die Webagentur Memories IT Company, die Buchungsplattform SunTickets und die Gedenkplattform BeOnMemories."
+    },
+    "legal": {
+      "title": "Impressum & Datenschutz",
+      "description": "Impressum und Datenschutzerklärung für raffaelesollecito.org gemäss Schweizer nDSG."
     }
   },
   "nav": {
@@ -57,6 +61,7 @@
     "documents": "Dokumente",
     "contact": "Kontakt",
     "archive": "Archiv",
+    "legal": "Impressum & Datenschutz",
     "resume": "Lebenslauf"
   },
   "hero": {
@@ -99,6 +104,11 @@
     "work_cta": "Alle Projekte",
     "trusted_title": "Laufbahn",
     "trusted_text": "Zuvor bei PwC Luxembourg, Volkswagen Digital Solutions, ITnet und Tantosvago; seit 2025 selbstständig, seit 2026 über mein Zürcher Unternehmen, die Kumokage GmbH.",
+    "kumokage_eyebrow": "Beratungsunternehmen · Zürich, Schweiz",
+    "kumokage_title": "Kumokage GmbH — mein Zürcher Cloud- & Sicherheitsunternehmen",
+    "kumokage_text": "Alle neuen Mandate für AWS-Architektur, Informationssicherheit, Live-Failover-Übungen und kontrollierte KI werden über die Kumokage GmbH (UID CHE-257.027.078 MWST) erbracht — mit direkter Schweizer B2B-Abrechnung und aktiver IT-Berufshaftpflicht.",
+    "kumokage_cta": "kumokage.com besuchen",
+    "kumokage_trust": "Schweizer B2B- & Sicherheitsprofil",
     "beyond_title": "Jenseits der Cloud",
     "beyond_headline": "Autor — und eine Geschichte, die ich nie verborgen habe",
     "beyond_books_title": "Zwei Memoiren",
@@ -107,14 +117,15 @@
     "beyond_case_text": "Zu Unrecht im Fall Meredith Kercher beschuldigt und 2015 vom italienischen Kassationsgerichtshof endgültig freigesprochen. Die Fakten, eine Chronologie und die Gerichtsdokumente finden Sie hier.",
     "cta_title": "Sie suchen einen Principal Architect?",
     "cta_text": "Ich übernehme nur wenige Engagements gleichzeitig — Architekturverantwortung, Sicherheitsprogramme, Plattformmigrationen, AI-native Entwicklerwerkzeuge.",
-    "cta_button": "Gespräch beginnen"
+    "cta_button": "Gespräch beginnen",
+    "cta_kumokage": "Kumokage GmbH besuchen"
   },
   "about": {
     "title": "Über mich",
     "headline": "Ingenieur aus Überzeugung. Architekt von Beruf. Autor durch die Umstände.",
     "bio_intro": "Ich bin Principal Cloud Solutions Architect mit mehr als zehn Jahren Erfahrung im Software-Engineering, davon sieben in AWS Platform Engineering, Sicherheit und DevOps. Ich habe vier AWS-Zertifizierungen, darunter Solutions Architect Professional und Security Specialty, und wirke als Subject Matter Expert an der Entwicklung von AWS-Zertifizierungsprüfungen mit. Ich entwerfe und liefere Multi-Account-Landing-Zones, Zero-Trust-Netzwerkperimeter, produktive Kubernetes-Plattformen, Multi-Region-Disaster-Recovery und agentische KI-Plattformen für Unternehmen und regulierte Kunden — eine europäische Institution, Volkswagen, einen globalen Gaming-Publisher, ein FCA-reguliertes Fintech, öffentliche Versorger und IoT-Unternehmen.",
     "bio_current": "Seit 2025 arbeite ich selbstständig, zunächst über Aspect Solutions in Portugal — meist eingebettet als Principal Architect im Plattform- oder Beratungsteam des Kunden. Im Oktober 2026 habe ich in Zürich die Kumokage GmbH gegründet, über die ich heute neue Mandate übernehme. Mir sind klare Verantwortungsgrenzen wichtig, Least Privilege, ein Change Management, das Ingenieure tatsächlich befolgen, und Designs, die eine Live-Failover-Übung überstehen.",
-    "bio_personal": "Ich bin außerdem Autor. Meine Memoiren Honor Bound erschienen 2012 bei Simon & Schuster, Un passo fuori dalla notte 2015 bei Longanesi. Nach Feierabend: Manga, lange Spaziergänge und gotische Architektur.",
+    "bio_personal": "Ich bin ausserdem Autor. Meine Memoiren Honor Bound erschienen 2012 bei Simon & Schuster, Un passo fuori dalla notte 2015 bei Longanesi. Nach Feierabend: Manga, lange Spaziergänge und gotische Architektur.",
     "case_title": "Zum Fall",
     "case_text": "Zwischen 2007 und 2015 wurde ich im Fall Meredith Kercher in Perugia zu Unrecht beschuldigt und verbrachte fast vier Jahre in Haft, bevor mich der italienische Kassationsgerichtshof am 27. März 2015 endgültig freisprach. Ich schloss mein Masterstudium ab, während das Verfahren noch lief, und arbeite seitdem ununterbrochen in der Software- und Cloud-Entwicklung. Ich verberge dieses Kapitel nicht und stelle es nicht in den Vordergrund: Die Fakten, eine Chronologie und die Gerichtsdokumente stehen auf einer eigenen Seite.",
     "case_link": "Fakten und FAQ lesen",
@@ -162,7 +173,8 @@
       }
     },
     "personal_title": "Der Mensch hinter dem Code",
-    "personal_text": "Geboren in Bari, aufgewachsen in Giovinazzo, ausgebildet in Perugia und Verona. Ich habe Ereignisse durchlebt, von denen die meisten Menschen nur lesen; sie haben mich Geduld gelehrt, den Wert von Beweisen und den Preis dafür, zur Wahrheit zu stehen. Dieselbe Entschlossenheit bringe ich in Systeme ein, die schützen, skalieren und Bestand haben müssen."
+    "personal_text": "Geboren in Bari, aufgewachsen in Giovinazzo, ausgebildet in Perugia und Verona. Ich habe Ereignisse durchlebt, von denen die meisten Menschen nur lesen; sie haben mich Geduld gelehrt, den Wert von Beweisen und den Preis dafür, zur Wahrheit zu stehen. Dieselbe Entschlossenheit bringe ich in Systeme ein, die schützen, skalieren und Bestand haben müssen.",
+    "family_link": "Familie & langjährige Freunde in Giovinazzo"
   },
   "experience": {
     "title": "Erfahrung",
@@ -203,7 +215,7 @@
         "role": "Solutions Architect",
         "period": "Okt 2021 — Feb 2023",
         "location": "Assago, Italien",
-        "description": "Begleitung von Mittelstands- und Großkunden bei Cloud-Einführung und Hybridbetrieb; Entwurf von Control-Tower-Landing-Zones; Integration von ServiceNow ITSM, CMDB und ITOM mit AWS Service Catalog; Bewertung einer Azure-SAP-Landschaft für die AWS-Migration."
+        "description": "Begleitung von Mittelstands- und Grosskunden bei Cloud-Einführung und Hybridbetrieb; Entwurf von Control-Tower-Landing-Zones; Integration von ServiceNow ITSM, CMDB und ITOM mit AWS Service Catalog; Bewertung einer Azure-SAP-Landschaft für die AWS-Migration."
       },
       "tantosvago": {
         "company": "Tantosvago",
@@ -310,7 +322,7 @@
       },
       "t2011": {
         "date": "3. Oktober 2011",
-        "text": "Freispruch in der Berufung durch das Berufungsschwurgericht Perugia (Kammer Hellmann), nachdem unabhängige Sachverständige die DNA-Beweise als unzuverlässig eingestuft hatten. Freilassung nach 1.427 Tagen Haft."
+        "text": "Freispruch in der Berufung durch das Berufungsschwurgericht Perugia (Kammer Hellmann), nachdem unabhängige Sachverständige die DNA-Beweise als unzuverlässig eingestuft hatten. Freilassung nach 1’427 Tagen Haft."
       },
       "t2013": {
         "date": "26. März 2013",
@@ -332,7 +344,7 @@
       },
       "q2": {
         "q": "Wie lange war er im Gefängnis?",
-        "a": "Fast vier Jahre — 1.427 Tage Untersuchungshaft im Gefängnis von Terni, vom 6. November 2007 bis zum 3. Oktober 2011, als er in der Berufung freigesprochen und freigelassen wurde. Die erneute Verurteilung 2014 führte nie zu einer Rückkehr ins Gefängnis und wurde 2015 aufgehoben."
+        "a": "Fast vier Jahre — 1’427 Tage Untersuchungshaft im Gefängnis von Terni, vom 6. November 2007 bis zum 3. Oktober 2011, als er in der Berufung freigesprochen und freigelassen wurde. Die erneute Verurteilung 2014 führte nie zu einer Rückkehr ins Gefängnis und wurde 2015 aufgehoben."
       },
       "q3": {
         "q": "Wer wurde wegen des Mordes verurteilt?",
@@ -384,9 +396,28 @@
     "whatsapp": "Nachricht per WhatsApp",
     "location": "Standort",
     "location_value": "Zürich, Schweiz · Kunden in der Schweiz und in ganz Europa",
+    "languages": "Arbeitssprachen",
+    "languages_value": "Englisch und Italienisch (Deutsch im Aufbau)",
     "social": "Online finden",
     "resume": "Druckbarer Lebenslauf (PDF)",
-    "availability": "Offen für neue Mandate über die Kumokage GmbH."
+    "credly": "Verifizierte AWS-Zertifizierungen (Credly)",
+    "availability": "Offen für neue Mandate über die Kumokage GmbH"
+  },
+  "legal": {
+    "eyebrow": "Impressum & Datenschutz",
+    "title": "Impressum und Datenschutz der Website",
+    "publisher_label": "Herausgeber",
+    "business_label": "Beratungsunternehmen",
+    "country": "Schweiz",
+    "contact_label": "Kontakt",
+    "privacy_title": "Datenschutz auf dieser Website (Schweizer nDSG)",
+    "privacy_1": "Diese Website setzt keine Cookies, verwendet keine Analyse- oder Werbe-Tracker von Dritten und lädt keine externen Schriften oder Skripte. Ihre Hell-/Dunkel-Einstellung wird ausschliesslich lokal im Browser (localStorage) gespeichert und verlässt Ihr Gerät nicht.",
+    "privacy_2": "Diese Website wird über Amazon CloudFront (AWS) ausgeliefert. Dabei werden standardmässige technische Anfragedaten (wie IP-Adresse, Zeitstempel und aufgerufene URL) zur zuverlässigen Auslieferung und Abwehr von Angriffen bearbeitet.",
+    "privacy_3": "Wenn Sie Raffaele Sollecito per E-Mail oder Telefon kontaktieren, werden Ihre Angaben ausschliesslich zur Beantwortung sowie zur Anbahnung oder Durchführung eines Mandats über die Kumokage GmbH verwendet (E-Mail-Betrieb über Google Workspace; Übermittlungen in die USA gemäss Art. 16 nDSG über das Swiss–U.S. Data Privacy Framework und vom EDÖB anerkannte Standardvertragsklauseln).",
+    "privacy_4": "Sie können jederzeit Auskunft über Ihre Personendaten sowie deren Berichtigung oder Löschung verlangen unter",
+    "consulting_title": "Beratungsmandate",
+    "consulting_text": "Alle geschäftlichen Beratungsmandate erfolgen über die Kumokage GmbH, Zürich. Vollständiges Impressum und nDSG-Hinweise finden Sie unter",
+    "updated": "Stand: 29. November 2026"
   },
   "footer": {
     "tagline": "Principal Cloud Solutions Architect · Gründer der Kumokage GmbH · Autor",
@@ -414,7 +445,7 @@
     "friends": {
       "antonella": {
         "name": "Antonella Petruzzella",
-        "quote": "Ich habe Raffaele im ersten Jahr des Gymnasiums kennengelernt — er war immer ein angenehmer, großzügiger und freundlicher Mensch. Eines Tages sagte er mir, jede Handlung müsse von einem Gefühl der Liebe und Zuneigung getragen sein, dass Liebe das Gefühl ist, das allem zugrunde liegt. An diesem Tag habe ich verstanden, dass es Menschen gibt, die noch an diese wichtigen Werte glauben. Raffaele ist einer der aufrichtigsten und ehrlichsten Menschen, die ich je gekannt habe, und ich bin stolz, seine Freundin zu sein."
+        "quote": "Ich habe Raffaele im ersten Jahr des Gymnasiums kennengelernt — er war immer ein angenehmer, grosszügiger und freundlicher Mensch. Eines Tages sagte er mir, jede Handlung müsse von einem Gefühl der Liebe und Zuneigung getragen sein, dass Liebe das Gefühl ist, das allem zugrunde liegt. An diesem Tag habe ich verstanden, dass es Menschen gibt, die noch an diese wichtigen Werte glauben. Raffaele ist einer der aufrichtigsten und ehrlichsten Menschen, die ich je gekannt habe, und ich bin stolz, seine Freundin zu sein."
       },
       "francesco": {
         "name": "Francesco Marrano",
@@ -422,7 +453,7 @@
       },
       "erica": {
         "name": "Erica Milillo",
-        "quote": "Ich nannte ihn den kleinen Lord wegen seiner Eleganz, seiner Feinfühligkeit, seines Respekts vor allen! Wenn ein Freund wegen einer Sache fern ist, die allen einen bitteren Nachgeschmack hinterlässt und einen machtlos fühlen lässt, fällt es ein wenig schwer, dieses freudige Lächeln hervorzuholen … aber die Erinnerungen an Raffaele sind nur Erinnerungen der Freude. Das ist Raffaele für mich — ein Prinz von großem Seelenadel!"
+        "quote": "Ich nannte ihn den kleinen Lord wegen seiner Eleganz, seiner Feinfühligkeit, seines Respekts vor allen! Wenn ein Freund wegen einer Sache fern ist, die allen einen bitteren Nachgeschmack hinterlässt und einen machtlos fühlen lässt, fällt es ein wenig schwer, dieses freudige Lächeln hervorzuholen … aber die Erinnerungen an Raffaele sind nur Erinnerungen der Freude. Das ist Raffaele für mich — ein Prinz von grossem Seelenadel!"
       },
       "milko": {
         "name": "Milko Desantis",
@@ -465,7 +496,7 @@
     },
     "beonmemories": {
       "name": "BeOnMemories",
-      "description": "Eine innovative Gedenkplattform im Web, mit der Nutzer ihren Verstorbenen von überall aus gedenken konnten. Nutzer konnten Rosen, Kerzen, Votivgegenstände und Blumenarrangements kaufen und per Kurier direkt ans Grab liefern lassen — alles über ein intuitives Online-Erlebnis. Die Plattform bot eine umfassende Datenbank der Friedhöfe in ganz Italien, sodass sich jedes Grab leicht finden und eine Lieferung ohne persönliche Anreise organisieren ließ.",
+      "description": "Eine innovative Gedenkplattform im Web, mit der Nutzer ihren Verstorbenen von überall aus gedenken konnten. Nutzer konnten Rosen, Kerzen, Votivgegenstände und Blumenarrangements kaufen und per Kurier direkt ans Grab liefern lassen — alles über ein intuitives Online-Erlebnis. Die Plattform bot eine umfassende Datenbank der Friedhöfe in ganz Italien, sodass sich jedes Grab leicht finden und eine Lieferung ohne persönliche Anreise organisieren liess.",
       "tech_title": "Plattform-Highlights",
       "features": {
         "cemetery_database": "Umfangreiche Datenbank italienischer Friedhöfe mit Grabsuche",
