@@ -57,6 +57,10 @@ resource "aws_cloudfront_response_headers_policy" "security" {
   comment = "Security headers for the static Next.js export"
 
   security_headers_config {
+    content_security_policy {
+      content_security_policy = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+      override                = true
+    }
     strict_transport_security {
       access_control_max_age_sec = 63072000
       include_subdomains         = true
@@ -74,17 +78,12 @@ resource "aws_cloudfront_response_headers_policy" "security" {
       referrer_policy = "strict-origin-when-cross-origin"
       override        = true
     }
-    xss_protection {
-      mode_block = true
-      protection = true
-      override   = true
-    }
   }
 
   custom_headers_config {
     items {
       header   = "Permissions-Policy"
-      value    = "camera=(), microphone=(), geolocation=(), interest-cohort=()"
+      value    = "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
       override = true
     }
   }

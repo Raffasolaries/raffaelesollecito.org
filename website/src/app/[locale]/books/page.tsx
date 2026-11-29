@@ -34,6 +34,23 @@ const PASSO = {
   isbn: "9788830443938",
 };
 
+function Buy({ href, label, primary }: { href: string; label: string; primary?: boolean }) {
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      className={
+        primary
+          ? "inline-flex items-center px-5 py-2.5 bg-foreground text-background hover:bg-accent font-medium rounded-md transition-colors"
+          : "inline-flex items-center px-5 py-2.5 border border-border hover:border-accent font-medium rounded-md transition-colors"
+      }
+    >
+      {label} ↗
+    </a>
+  );
+}
+
 export default async function BooksPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
@@ -84,21 +101,6 @@ export default async function BooksPage({ params }: { params: Promise<{ locale: 
       breadcrumbLd(locale, tn("home"), tn("books"), "books/"),
     ],
   };
-
-  const Buy = ({ href, label, primary }: { href: string; label: string; primary?: boolean }) => (
-    <a
-      href={href}
-      target="_blank"
-      rel="noopener noreferrer"
-      className={
-        primary
-          ? "inline-flex items-center px-5 py-2.5 bg-foreground text-background hover:bg-accent font-medium rounded-md transition-colors"
-          : "inline-flex items-center px-5 py-2.5 border border-border hover:border-accent font-medium rounded-md transition-colors"
-      }
-    >
-      {label} ↗
-    </a>
-  );
 
   return (
     <>

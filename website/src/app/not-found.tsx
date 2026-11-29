@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { fontVariables } from "@/lib/fonts";
 import { THEME_INIT_SCRIPT } from "@/lib/theme";
 import "./globals.css";
 
@@ -10,7 +11,7 @@ export const metadata = {
 /** Root 404 (served by CloudFront custom_error_response for 403/404). Trilingual (EN/IT/DE), self-contained. */
 export default function NotFound() {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" className={`dark ${fontVariables}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
       </head>

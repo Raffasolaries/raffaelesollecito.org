@@ -93,10 +93,11 @@ jobs:
           reporter: github-pr-check
           filter_mode: added
           level: error
-          # Italian copy is not English typos
+          # Italian/German copy and generated lockfiles are not English typos
           exclude: |
             ./website/src/messages/it.json
             ./website/src/messages/de.json
+            ./website/package-lock.json
 
   yamllint:
     runs-on: ubuntu-latest

@@ -44,6 +44,10 @@
     "archive": {
       "title": "Archive — Memories IT Company, SunTickets, BeOnMemories",
       "description": "Raffaele Sollecito's entrepreneurial ventures before cloud architecture: the Memories IT Company web agency, the SunTickets booking platform and the BeOnMemories memorial platform."
+    },
+    "legal": {
+      "title": "Legal Notice & Privacy",
+      "description": "Legal notice (Impressum) and website privacy notice for raffaelesollecito.org under Swiss nDSG / FADP."
     }
   },
   "nav": {
@@ -57,6 +61,7 @@
     "documents": "Documents",
     "contact": "Contact",
     "archive": "Archive",
+    "legal": "Legal & Privacy",
     "resume": "Résumé"
   },
   "hero": {
@@ -99,6 +104,11 @@
     "work_cta": "All engagements",
     "trusted_title": "Career",
     "trusted_text": "Previously with PwC Luxembourg, Volkswagen Digital Solutions, ITnet and Tantosvago; independent since 2025, and since 2026 through my Zürich company, Kumokage GmbH.",
+    "kumokage_eyebrow": "Consulting Studio · Zürich, Switzerland",
+    "kumokage_title": "Kumokage GmbH — my Zürich cloud & security consultancy",
+    "kumokage_text": "All new commercial AWS architecture, security, live failover drill and governed AI engagements are delivered through Kumokage GmbH (UID CHE-257.027.078 MWST), with direct Swiss B2B contracting and active IT professional indemnity cover.",
+    "kumokage_cta": "Visit kumokage.com",
+    "kumokage_trust": "Swiss B2B & Security Facts",
     "beyond_title": "Beyond the cloud",
     "beyond_headline": "Author, and a story I have never hidden",
     "beyond_books_title": "Two memoirs",
@@ -107,7 +117,8 @@
     "beyond_case_text": "Wrongfully accused in the Meredith Kercher case and definitively acquitted by Italy's Supreme Court in 2015. The facts, a timeline and the court documents are here.",
     "cta_title": "Need a principal architect?",
     "cta_text": "I take on a small number of engagements at a time — architecture ownership, security programs, platform migrations, AI-native developer tooling.",
-    "cta_button": "Start a conversation"
+    "cta_button": "Start a conversation",
+    "cta_kumokage": "Visit Kumokage GmbH"
   },
   "about": {
     "title": "About",
@@ -162,7 +173,8 @@
       }
     },
     "personal_title": "The person behind the code",
-    "personal_text": "Born in Bari, raised in Giovinazzo, educated in Perugia and Verona. I have lived through events most people only read about; they taught me patience, the value of evidence and the cost of standing by the truth. I bring the same determination to systems that have to protect, scale and endure."
+    "personal_text": "Born in Bari, raised in Giovinazzo, educated in Perugia and Verona. I have lived through events most people only read about; they taught me patience, the value of evidence and the cost of standing by the truth. I bring the same determination to systems that have to protect, scale and endure.",
+    "family_link": "Family & lifelong friends in Giovinazzo"
   },
   "experience": {
     "title": "Experience",
@@ -384,9 +396,28 @@
     "whatsapp": "Message me on WhatsApp",
     "location": "Location",
     "location_value": "Zürich, Switzerland · Clients in Switzerland and across Europe",
+    "languages": "Working languages",
+    "languages_value": "English and Italian (German in progress)",
     "social": "Find me online",
     "resume": "Printable résumé (PDF)",
-    "availability": "Taking on new engagements through Kumokage GmbH."
+    "credly": "Verified AWS Credentials (Credly)",
+    "availability": "Taking on new engagements through Kumokage GmbH"
+  },
+  "legal": {
+    "eyebrow": "Legal & Privacy",
+    "title": "Legal notice & website privacy",
+    "publisher_label": "Publisher",
+    "business_label": "Consulting entity",
+    "country": "Switzerland",
+    "contact_label": "Contact",
+    "privacy_title": "Privacy on this website (Swiss nDSG / FADP)",
+    "privacy_1": "This website sets no cookies, runs no third-party analytics or advertising trackers, and loads no external fonts or scripts from third parties. Your dark/light theme preference is stored solely in your browser's localStorage and never leaves your device.",
+    "privacy_2": "This site is served via Amazon CloudFront (AWS), which processes standard technical request data (such as IP address, timestamp and requested URL) to deliver pages reliably and defend against abuse.",
+    "privacy_3": "If you contact Raffaele Sollecito by email or phone, your details are used only to respond and, where relevant, to prepare or deliver a consulting engagement through Kumokage GmbH (operated on Google Workspace, with cross-border transfers under the Swiss–U.S. Data Privacy Framework and FDPIC-recognized Standard Contractual Clauses per Art. 16 nDSG).",
+    "privacy_4": "You may request access to, correction or deletion of your personal data at any time by writing to",
+    "consulting_title": "Commercial consulting engagements",
+    "consulting_text": "All consulting services are contracted through Kumokage GmbH, Zürich. See full corporate legal notice and nDSG disclosures at",
+    "updated": "Last updated: 29 November 2026"
   },
   "footer": {
     "tagline": "Principal Cloud Solutions Architect · Founder, Kumokage GmbH · Author",

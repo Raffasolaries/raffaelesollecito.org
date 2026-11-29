@@ -1,34 +1,16 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono, Source_Serif_4 } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
-import { GoogleAnalytics } from "@next/third-parties/google";
 import { locales, type Locale } from "@/i18n/config";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { JsonLd } from "@/components/JsonLd";
+import { fontVariables } from "@/lib/fonts";
 import { SITE_URL, PERSON_ID, WEBSITE_ID, RESUME_URL, CONTACT, COMPANY } from "@/lib/site";
 import { THEME_COLORS, THEME_INIT_SCRIPT } from "@/lib/theme";
 import { CERTS, badgeUrl } from "@/lib/certs";
 import "../globals.css";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const sourceSerif = Source_Serif_4({
-  variable: "--font-display",
-  subsets: ["latin"],
-  weight: ["600", "700"],
-  display: "swap",
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
@@ -114,6 +96,7 @@ const entityGraph = {
       telephone: CONTACT.phone,
       worksFor: {
         "@type": "Organization",
+        "@id": COMPANY.id,
         name: COMPANY.name,
         url: COMPANY.url,
         sameAs: [COMPANY.linkedin],
@@ -135,7 +118,7 @@ const entityGraph = {
         "Amazon EKS", "Kubernetes", "Terraform", "AWS CDK", "CloudFormation", "Disaster Recovery",
         "Amazon Bedrock", "Agentic AI", "GitLab CI/CD", "Zero Trust Networking",
       ],
-      knowsLanguage: ["it", "en", "es", "de"],
+      knowsLanguage: ["it", "en"],
       sameAs: [
         "https://www.linkedin.com/in/raffasolaries",
         "https://github.com/Raffasolaries",
@@ -176,10 +159,9 @@ export default async function LocaleLayout({
 
   setRequestLocale(locale);
   const messages = await getMessages();
-  const gaId = process.env.NEXT_PUBLIC_GA_ID;
 
   return (
-    <html lang={locale} suppressHydrationWarning>
+    <html lang={locale} className={`dark ${fontVariables}`} suppressHydrationWarning>
       <head>
         <script
           dangerouslySetInnerHTML={{
@@ -188,9 +170,7 @@ export default async function LocaleLayout({
         />
         <JsonLd data={entityGraph} />
       </head>
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} ${sourceSerif.variable} font-sans antialiased bg-background text-foreground`}
-      >
+      <body className="font-sans antialiased bg-background text-foreground">
         <NextIntlClientProvider messages={messages}>
           <div className="min-h-screen flex flex-col">
             <Header />
@@ -198,7 +178,6 @@ export default async function LocaleLayout({
             <Footer />
           </div>
         </NextIntlClientProvider>
-        {gaId ? <GoogleAnalytics gaId={gaId} /> : null}
       </body>
     </html>
   );

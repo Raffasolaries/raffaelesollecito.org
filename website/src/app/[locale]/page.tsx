@@ -3,7 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import Link from "next/link";
 import { Section, SectionHeader } from "@/components/Section";
 import { CERTS, CREDLY_PROFILE, badgeUrl } from "@/lib/certs";
-import { pageMetadata, RESUME_URL } from "@/lib/site";
+import { COMPANY, RESUME_URL, kumokageUrl, pageMetadata } from "@/lib/site";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -28,6 +28,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations();
+  const studioUrl = kumokageUrl(locale);
+  const studioTrustUrl = kumokageUrl(locale, "trust");
 
   return (
     <>
@@ -54,13 +56,18 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                   {t("hero.cta_work")}
                   <svg className="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
                 </Link>
-                <a href={RESUME_URL} className="inline-flex items-center px-6 py-3 border border-border hover:border-accent text-foreground font-medium rounded-md transition-colors">
+                <a
+                  href={studioUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center px-6 py-3 border border-accent/60 bg-accent/10 hover:bg-accent hover:text-background text-foreground font-medium rounded-md transition-colors"
+                >
+                  {COMPANY.name} ↗
+                </a>
+                <a href={RESUME_URL} className="inline-flex items-center px-5 py-3 border border-border hover:border-accent text-foreground font-medium rounded-md transition-colors">
                   <svg className="mr-2 w-4 h-4 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16" /></svg>
                   {t("hero.cta_resume")}
                 </a>
-                <Link href={`/${locale}/contact/`} className="inline-flex items-center px-6 py-3 text-muted hover:text-foreground font-medium rounded-md transition-all">
-                  {t("hero.cta_contact")}
-                </Link>
               </div>
 
               <div className="mt-12 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-muted animate-fade-up" style={{ animationDelay: "0.5s" }}>
@@ -68,22 +75,30 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                   <svg className="w-4 h-4 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
                   {t("hero.location")}
                 </span>
-                <span className="inline-flex items-center gap-2">
+                <a
+                  href={studioUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 hover:text-accent transition-colors"
+                >
                   <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true" />
-                  {t("hero.availability")}
-                </span>
+                  {t("hero.availability")} ↗
+                </a>
               </div>
             </div>
 
-            <div className="lg:col-span-2 hidden lg:block animate-fade-up" style={{ animationDelay: "0.5s" }}>
-              <img
-                src="/images/raffaele-3.jpg"
-                alt="Raffaele Sollecito, Principal Cloud Solutions Architect"
-                width={2560}
-                height={1706}
-                fetchPriority="high"
-                className="w-full rounded-2xl border border-border object-cover aspect-[4/5]"
-              />
+            <div className="lg:col-span-2 animate-fade-up" style={{ animationDelay: "0.5s" }}>
+              <picture>
+                <source srcSet="/images/raffaele-3.webp" type="image/webp" />
+                <img
+                  src="/images/raffaele-3.jpg"
+                  alt="Raffaele Sollecito, Principal Cloud Solutions Architect"
+                  width={1280}
+                  height={853}
+                  fetchPriority="high"
+                  className="w-full max-w-sm lg:max-w-none rounded-2xl border border-border object-cover aspect-[4/3] lg:aspect-[4/5]"
+                />
+              </picture>
             </div>
           </div>
         </div>
@@ -175,8 +190,55 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         </p>
       </Section>
 
+      {/* ───────────────── Kumokage GmbH bridge ───────────────── */}
+      <Section className="bg-surface/30 !py-16">
+        <div className="rounded-2xl border border-border bg-surface p-8 sm:p-10 grid lg:grid-cols-[1.5fr_auto] gap-8 items-center">
+          <div>
+            <p className="text-accent font-mono text-xs tracking-widest uppercase">{t("home.kumokage_eyebrow")}</p>
+            <h2 className="mt-2 text-2xl sm:text-3xl font-bold tracking-tight">{t("home.kumokage_title")}</h2>
+            <p className="mt-3 text-muted leading-relaxed max-w-2xl">{t("home.kumokage_text")}</p>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <a
+                href={studioUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center px-5 py-2.5 bg-foreground text-background hover:bg-accent font-medium text-sm rounded-md transition-colors"
+              >
+                {t("home.kumokage_cta")} ↗
+              </a>
+              <a
+                href={studioTrustUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center px-5 py-2.5 border border-border hover:border-accent text-sm font-medium rounded-md transition-colors"
+              >
+                {t("home.kumokage_trust")} ↗
+              </a>
+            </div>
+          </div>
+          <div className="flex justify-start lg:justify-end">
+            <img
+              src="/kumokage-mark-dark.svg"
+              alt="Kumokage GmbH crest"
+              width={1448}
+              height={913}
+              loading="lazy"
+              className="hidden dark:block w-40 sm:w-48 h-auto"
+            />
+            <img
+              src="/kumokage-mark.svg"
+              alt="Kumokage GmbH crest"
+              width={1448}
+              height={913}
+              loading="lazy"
+              className="block dark:hidden w-40 sm:w-48 h-auto"
+            />
+          </div>
+        </div>
+      </Section>
+
       {/* ───────────────── Beyond the cloud ───────────────── */}
-      <Section className="bg-surface/30">
+      <Section>
         <SectionHeader title={t("home.beyond_title")} headline={t("home.beyond_headline")} />
         <div className="grid md:grid-cols-2 gap-6">
           <Link href={`/${locale}/books/`} className="group flex gap-6 p-7 bg-surface rounded-lg border border-border hover:border-accent/30 transition-all">
@@ -199,12 +261,13 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       </Section>
 
       {/* ───────────────── CTA ───────────────── */}
-      <Section>
+      <Section className="bg-surface/30">
         <div className="rounded-2xl border border-border bg-surface p-10 sm:p-14 text-center">
           <h2 className="text-3xl sm:text-4xl font-bold tracking-tight">{t("home.cta_title")}</h2>
           <p className="mt-4 text-muted max-w-2xl mx-auto">{t("home.cta_text")}</p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Link href={`/${locale}/contact/`} className="inline-flex items-center px-6 py-3 bg-foreground text-background hover:bg-accent font-medium rounded-md transition-colors">{t("home.cta_button")}</Link>
+            <a href={studioUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center px-6 py-3 border border-accent/60 hover:bg-accent hover:text-background font-medium rounded-md transition-colors">{t("home.cta_kumokage")} ↗</a>
             <a href={RESUME_URL} className="inline-flex items-center px-6 py-3 border border-border hover:border-accent font-medium rounded-md transition-colors">{t("hero.cta_resume")}</a>
           </div>
         </div>
