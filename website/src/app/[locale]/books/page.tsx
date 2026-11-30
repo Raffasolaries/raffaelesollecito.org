@@ -105,18 +105,18 @@ export default async function BooksPage({ params }: { params: Promise<{ locale: 
   return (
     <>
       <JsonLd data={booksLd} />
-      <Section className="pt-32">
+      <Section className="!pt-8 sm:!pt-12">
         <SectionHeader title={t("title")} headline={t("headline")} subtitle={t("subtitle")} />
 
         {/* Honor Bound */}
-        <article id="honor-bound" className="grid lg:grid-cols-5 gap-12 items-start scroll-mt-28">
+        <article id="honor-bound" className="grid lg:grid-cols-5 gap-8 lg:gap-12 items-start scroll-mt-24">
           <div className="lg:col-span-2 flex justify-center lg:justify-start">
             <img
               src={HONOR.cover}
               alt="Honor Bound book cover"
               width={678}
               height={1024}
-              className="w-64 rounded-lg shadow-xl border border-border"
+              className="w-48 sm:w-64 rounded-lg shadow-xl border border-border"
             />
           </div>
           <div className="lg:col-span-3 space-y-6">
@@ -142,7 +142,7 @@ export default async function BooksPage({ params }: { params: Promise<{ locale: 
 
       {/* Un passo fuori dalla notte */}
       <Section className="bg-surface/30">
-        <article id="un-passo-fuori-dalla-notte" className="grid lg:grid-cols-5 gap-12 items-start scroll-mt-28">
+        <article id="un-passo-fuori-dalla-notte" className="grid lg:grid-cols-5 gap-8 lg:gap-12 items-start scroll-mt-24">
           <div className="lg:col-span-3 space-y-6 order-2 lg:order-1">
             <div>
               <h2 className="text-3xl font-bold tracking-tight">{t("passo.title")}</h2>
@@ -165,7 +165,7 @@ export default async function BooksPage({ params }: { params: Promise<{ locale: 
               width={912}
               height={1401}
               loading="lazy"
-              className="w-64 rounded-lg shadow-xl border border-border"
+              className="w-48 sm:w-64 rounded-lg shadow-xl border border-border"
             />
           </div>
         </article>

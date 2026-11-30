@@ -3,7 +3,6 @@
 import { useTranslations } from "next-intl";
 import { usePathname } from "next/navigation";
 import Link from "next/link";
-import { Seal } from "./Seal";
 import { COMPANY, RESUME_URL, kumokageUrl } from "@/lib/site";
 
 export function Footer() {
@@ -15,12 +14,11 @@ export function Footer() {
 
   return (
     <footer className="relative overflow-hidden border-t border-border bg-surface/50 mandala mandala-left">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Brand */}
           <div>
-            <span className="inline-flex items-center gap-3 font-display text-xl font-semibold">
-              <Seal size={36} />
+            <span className="font-display text-xl font-semibold tracking-tight">
               Raffaele Sollecito
             </span>
             <p className="mt-2 text-sm text-muted">
@@ -36,44 +34,47 @@ export function Footer() {
             </a>
           </div>
 
-          {/* Primary Links */}
-          <div className="text-sm space-y-2">
-            <a href={RESUME_URL} className="block text-muted hover:text-accent transition-colors">
-              {tn("resume")}
-            </a>
-            <a
-              href={kumokageUrl(locale)}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="block text-muted hover:text-accent transition-colors"
-            >
-              {COMPANY.name} ↗
-            </a>
-            <Link href={`/${locale}/books/`} className="block text-muted hover:text-accent transition-colors">
-              {tn("books")}
-            </Link>
-            <Link href={`/${locale}/case/`} className="block text-muted hover:text-accent transition-colors">
-              {tn("case")}
-            </Link>
-            <Link href={`/${locale}/contact/`} className="block text-muted hover:text-accent transition-colors">
-              {tn("contact")}
-            </Link>
-          </div>
+          {/* Link columns: side-by-side 2-col on mobile, separate cols on md+ */}
+          <div className="grid grid-cols-2 gap-6 md:contents">
+            {/* Primary Links */}
+            <div className="text-sm space-y-2">
+              <a href={RESUME_URL} className="block text-muted hover:text-accent transition-colors">
+                {tn("resume")}
+              </a>
+              <a
+                href={kumokageUrl(locale)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block text-muted hover:text-accent transition-colors"
+              >
+                {COMPANY.name} ↗
+              </a>
+              <Link href={`/${locale}/books/`} className="block text-muted hover:text-accent transition-colors">
+                {tn("books")}
+              </Link>
+              <Link href={`/${locale}/case/`} className="block text-muted hover:text-accent transition-colors">
+                {tn("case")}
+              </Link>
+              <Link href={`/${locale}/contact/`} className="block text-muted hover:text-accent transition-colors">
+                {tn("contact")}
+              </Link>
+            </div>
 
-          {/* Archive & Legal */}
-          <div className="text-sm space-y-2">
-            <Link href={`/${locale}/documents/`} className="block text-muted hover:text-accent transition-colors">
-              {tn("documents")}
-            </Link>
-            <Link href={`/${locale}/family/`} className="block text-muted hover:text-accent transition-colors">
-              {tn("family")}
-            </Link>
-            <Link href={`/${locale}/archive/`} className="block text-muted hover:text-accent transition-colors">
-              {tn("archive")}
-            </Link>
-            <Link href={`/${locale}/legal/`} className="block text-muted hover:text-accent transition-colors">
-              {tn("legal")}
-            </Link>
+            {/* Archive & Legal */}
+            <div className="text-sm space-y-2">
+              <Link href={`/${locale}/documents/`} className="block text-muted hover:text-accent transition-colors">
+                {tn("documents")}
+              </Link>
+              <Link href={`/${locale}/family/`} className="block text-muted hover:text-accent transition-colors">
+                {tn("family")}
+              </Link>
+              <Link href={`/${locale}/archive/`} className="block text-muted hover:text-accent transition-colors">
+                {tn("archive")}
+              </Link>
+              <Link href={`/${locale}/legal/`} className="block text-muted hover:text-accent transition-colors">
+                {tn("legal")}
+              </Link>
+            </div>
           </div>
 
           {/* Social & Copyright */}

@@ -22,7 +22,7 @@ export default async function ArchivePage({
 
   return (
     <>
-      <Section className="pt-32">
+      <Section className="!pt-8 sm:!pt-12 !pb-4 sm:!pb-8">
       <JsonLd data={breadcrumbLd(locale, tn("home"), tn("archive"), "archive/")} />
         <SectionHeader
           title={t("title")}
@@ -33,7 +33,7 @@ export default async function ArchivePage({
 
       {/* Memories IT Company */}
       <Section className="bg-surface/30">
-        <div className="grid lg:grid-cols-5 gap-12">
+        <div className="grid lg:grid-cols-5 gap-8 lg:gap-12">
           <div className="lg:col-span-3">
             <div className="flex items-center gap-3 mb-4">
               <span className="text-xs font-mono text-accent bg-accent/10 px-2.5 py-1 rounded">
@@ -86,7 +86,7 @@ export default async function ArchivePage({
 
       {/* SunTickets */}
       <Section>
-        <div className="grid lg:grid-cols-5 gap-12">
+        <div className="grid lg:grid-cols-5 gap-8 lg:gap-12">
           <div className="lg:col-span-3">
             <div className="flex items-center gap-6 mb-6">
               <img
@@ -143,7 +143,7 @@ export default async function ArchivePage({
 
       {/* BeOnMemories */}
       <Section className="bg-surface/30">
-        <div className="grid lg:grid-cols-5 gap-12">
+        <div className="grid lg:grid-cols-5 gap-8 lg:gap-12">
           <div className="lg:col-span-3">
             <h3 className="text-2xl font-bold mb-4">
               {t("beonmemories.name")}

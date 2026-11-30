@@ -11,14 +11,14 @@ export function LocaleSwitcher() {
   const currentLocale = segments[1] as Locale;
 
   return (
-    <nav aria-label="Language" className="flex items-center gap-1 font-mono text-xs font-medium">
+    <nav aria-label="Language" className="flex items-center gap-0.5 sm:gap-1 font-mono text-xs font-medium">
       {locales.map((locale, i) => {
         const active = locale === currentLocale;
         const targetPath = active
           ? pathname
           : ["", locale, ...segments.slice(2)].join("/") || `/${locale}/`;
         return (
-          <span key={locale} className="flex items-center gap-1">
+          <span key={locale} className="flex items-center gap-0.5 sm:gap-1">
             {i > 0 ? (
               <span aria-hidden="true" className="text-border">
                 ·
@@ -30,7 +30,7 @@ export function LocaleSwitcher() {
               lang={locale}
               aria-current={active ? "page" : undefined}
               title={localeNames[locale]}
-              className={`rounded px-1.5 py-1 tracking-wider transition-colors ${
+              className={`rounded px-1 sm:px-1.5 py-1 tracking-wider transition-colors ${
                 active
                   ? "text-foreground underline decoration-accent decoration-2 underline-offset-4"
                   : "text-muted hover:text-foreground"

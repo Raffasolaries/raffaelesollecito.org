@@ -53,30 +53,30 @@ export default async function CasePage({ params }: { params: Promise<{ locale: s
     <>
       <JsonLd data={ld} />
 
-      <Section className="pt-32 mandala">
+      <Section className="!pt-8 sm:!pt-12 mandala overflow-x-clip">
         <SectionHeader title={t("title")} headline={t("headline")} />
-        <div className="max-w-3xl space-y-6">
-          <p className="text-lg sm:text-xl leading-relaxed">{t("lede")}</p>
-          <p className="text-muted leading-relaxed border-l-2 border-border pl-5">{t("respect")}</p>
+        <div className="max-w-3xl space-y-5 sm:space-y-6">
+          <p className="text-base sm:text-xl leading-relaxed">{t("lede")}</p>
+          <p className="text-sm sm:text-base text-muted leading-relaxed border-l-2 border-border pl-4 sm:pl-5">{t("respect")}</p>
         </div>
       </Section>
 
       {/* Timeline */}
       <Section className="bg-surface/30">
-        <h2 className="text-2xl font-bold mb-10">{t("sections.timeline")}</h2>
+        <h2 className="text-2xl font-bold mb-6 sm:mb-10">{t("sections.timeline")}</h2>
         <ol className="relative">
-          <div className="absolute left-4 top-0 bottom-0 w-px bg-gradient-to-b from-border via-border to-accent" aria-hidden="true" />
-          <div className="space-y-8">
+          <div className="absolute left-3 sm:left-4 top-0 bottom-0 w-px bg-gradient-to-b from-border via-border to-accent" aria-hidden="true" />
+          <div className="space-y-6 sm:space-y-8">
             {TIMELINE.map((k, i) => (
-              <li key={k} className="relative pl-12">
+              <li key={k} className="relative pl-9 sm:pl-12">
                 <div
-                  className={`absolute left-4 top-1.5 w-3 h-3 rounded-full -translate-x-[5px] ${
+                  className={`absolute left-3 sm:left-4 top-1.5 w-3 h-3 rounded-full -translate-x-[5px] ${
                     i === TIMELINE.length - 1 ? "bg-accent border-2 border-accent" : "bg-background border-2 border-muted"
                   }`}
                   aria-hidden="true"
                 />
                 <time className="text-sm font-mono text-accent">{t(`timeline.${k}.date`)}</time>
-                <p className="mt-1 text-foreground max-w-3xl leading-relaxed">{t(`timeline.${k}.text`)}</p>
+                <p className="mt-1 text-sm sm:text-base text-foreground max-w-3xl leading-relaxed">{t(`timeline.${k}.text`)}</p>
               </li>
             ))}
           </div>
@@ -85,31 +85,31 @@ export default async function CasePage({ params }: { params: Promise<{ locale: s
 
       {/* FAQ */}
       <Section>
-        <h2 className="text-2xl font-bold mb-10">{t("sections.faq")}</h2>
-        <div className="grid md:grid-cols-2 gap-x-12 gap-y-8 max-w-5xl">
+        <h2 className="text-2xl font-bold mb-6 sm:mb-10">{t("sections.faq")}</h2>
+        <div className="grid md:grid-cols-2 gap-x-12 gap-y-6 sm:gap-y-8 max-w-5xl">
           {FAQ.map((k) => (
             <div key={k}>
-              <h3 className="font-semibold text-lg">{t(`faq.${k}.q`)}</h3>
-              <p className="mt-2 text-muted leading-relaxed">{t(`faq.${k}.a`)}</p>
+              <h3 className="font-semibold text-base sm:text-lg">{t(`faq.${k}.q`)}</h3>
+              <p className="mt-2 text-sm sm:text-base text-muted leading-relaxed">{t(`faq.${k}.a`)}</p>
             </div>
           ))}
         </div>
       </Section>
 
       {/* Documents + Books */}
-      <Section className="bg-surface/30 !py-16">
-        <div className="grid md:grid-cols-2 gap-6">
-          <div className="bg-surface border border-border rounded-lg p-8">
-            <h3 className="text-xl font-bold mb-3">{t("sections.documents")}</h3>
-            <p className="text-muted mb-6">{t("documents_text")}</p>
-            <Link href={`/${locale}/documents/`} className="inline-flex items-center px-5 py-2.5 bg-foreground text-background hover:bg-accent font-medium rounded-md transition-colors">
+      <Section className="bg-surface/30 !py-10 sm:!py-14">
+        <div className="grid md:grid-cols-2 gap-4 sm:gap-6">
+          <div className="bg-surface border border-border rounded-lg p-6 sm:p-8">
+            <h3 className="text-xl font-bold mb-2.5">{t("sections.documents")}</h3>
+            <p className="text-sm sm:text-base text-muted mb-5 sm:mb-6">{t("documents_text")}</p>
+            <Link href={`/${locale}/documents/`} className="inline-flex items-center px-5 py-2.5 bg-foreground text-background hover:bg-accent font-medium text-sm rounded-md transition-colors">
               {t("documents_cta")} →
             </Link>
           </div>
-          <div className="bg-surface border border-border rounded-lg p-8">
-            <h3 className="text-xl font-bold mb-3">{t("sections.books")}</h3>
-            <p className="text-muted mb-6">{t("books_text")}</p>
-            <Link href={`/${locale}/books/`} className="inline-flex items-center px-5 py-2.5 border border-border hover:border-accent font-medium rounded-md transition-colors">
+          <div className="bg-surface border border-border rounded-lg p-6 sm:p-8">
+            <h3 className="text-xl font-bold mb-2.5">{t("sections.books")}</h3>
+            <p className="text-sm sm:text-base text-muted mb-5 sm:mb-6">{t("books_text")}</p>
+            <Link href={`/${locale}/books/`} className="inline-flex items-center px-5 py-2.5 border border-border hover:border-accent font-medium text-sm rounded-md transition-colors">
               {t("books_cta")} →
             </Link>
           </div>

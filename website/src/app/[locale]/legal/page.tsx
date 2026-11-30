@@ -27,7 +27,7 @@ export default async function LegalPage({ params }: { params: Promise<{ locale: 
   const studioLegalUrl = kumokageUrl(locale, "legal");
 
   return (
-    <Section className="pt-32">
+    <Section className="!pt-8 sm:!pt-12">
       <JsonLd data={breadcrumbLd(locale, tn("home"), tn("legal"), "legal/")} />
       <div className="max-w-3xl">
         <SectionHeader title={t("eyebrow")} headline={t("title")} />

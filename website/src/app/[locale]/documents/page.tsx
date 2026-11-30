@@ -63,7 +63,7 @@ export default async function DocumentsPage({
   const categories = ["verdicts", "appeals", "expert", "other"] as const;
 
   return (
-    <Section className="pt-32">
+    <Section className="!pt-8 sm:!pt-12">
       <JsonLd data={breadcrumbLd(locale, tn("home"), tn("documents"), "documents/")} />
       <SectionHeader
         title={t("title")}
@@ -71,7 +71,7 @@ export default async function DocumentsPage({
         subtitle={t("subtitle")}
       />
 
-      <div className="space-y-12">
+      <div className="space-y-8 sm:space-y-12">
         {categories.map((cat) => (
           <div key={cat}>
             <h3 className="text-xl font-bold mb-4 flex items-center gap-2">
