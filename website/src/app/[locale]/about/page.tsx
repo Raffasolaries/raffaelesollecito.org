@@ -29,10 +29,10 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
   return (
     <>
       <JsonLd data={ld} />
-      <Section className="pt-32">
+      <Section className="!pt-8 sm:!pt-12">
         <SectionHeader title={t("title")} headline={t("headline")} />
 
-        <div className="grid lg:grid-cols-5 gap-12">
+        <div className="grid lg:grid-cols-5 gap-8 lg:gap-12">
           <div className="lg:col-span-3 space-y-6">
             <p className="text-lg leading-relaxed">{t("bio_intro")}</p>
             <p className="text-muted leading-relaxed">
@@ -82,10 +82,10 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
 
       {/* How I work */}
       <Section className="bg-surface/30">
-        <h2 className="text-2xl font-bold mb-8">{t("values_title")}</h2>
-        <div className="grid md:grid-cols-3 gap-6">
+        <h2 className="text-2xl font-bold mb-6 sm:mb-8">{t("values_title")}</h2>
+        <div className="grid md:grid-cols-3 gap-4 sm:gap-6">
           {(["ownership", "evidence", "governance"] as const).map((k) => (
-            <div key={k} className="p-6 bg-surface rounded-lg border border-border">
+            <div key={k} className="p-5 sm:p-6 bg-surface rounded-lg border border-border">
               <h3 className="font-semibold text-lg">{t(`values.${k}.title`)}</h3>
               <p className="mt-2 text-sm text-muted leading-relaxed">{t(`values.${k}.text`)}</p>
             </div>
@@ -94,8 +94,8 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
       </Section>
 
       {/* Gallery */}
-      <Section className="!py-12">
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+      <Section className="!py-10 sm:!py-12">
+        <div className="grid grid-cols-3 gap-2.5 sm:gap-4">
           {[
             { webp: "/images/raffaele-2.webp", src: "/images/raffaele-2.jpg", alt: "Raffaele Sollecito", w: 509, h: 521 },
             { webp: "/images/raffaele-3.webp", src: "/images/raffaele-3.jpg", alt: "Raffaele Sollecito — interview", w: 1280, h: 853 },

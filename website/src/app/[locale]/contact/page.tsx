@@ -23,7 +23,7 @@ export default async function ContactPage({
   const studioUrl = kumokageUrl(locale);
 
   return (
-    <Section className="pt-32">
+    <Section className="!pt-8 sm:!pt-12">
       <JsonLd data={breadcrumbLd(locale, tn("home"), tn("contact"), "contact/")} />
       <SectionHeader
         title={t("title")}
@@ -31,9 +31,9 @@ export default async function ContactPage({
         subtitle={t("subtitle")}
       />
 
-      <div className="grid md:grid-cols-2 gap-12">
+      <div className="grid md:grid-cols-2 gap-8 md:gap-12">
         {/* Contact Info */}
-        <div className="space-y-8">
+        <div className="space-y-6 sm:space-y-8">
           {/* Availability badge */}
           <a
             href={studioUrl}
@@ -115,7 +115,7 @@ export default async function ContactPage({
         </div>
 
         {/* Social Links Card */}
-        <div className="bg-surface border border-border rounded-lg p-8">
+        <div className="bg-surface border border-border rounded-lg p-6 sm:p-8">
           <h3 className="text-lg font-semibold mb-6">{t("social")}</h3>
           <div className="space-y-4">
             <a

@@ -54,7 +54,7 @@ export default async function FamilyPage({
   return (
     <>
       {/* Intro */}
-      <Section className="pt-32">
+      <Section className="!pt-8 sm:!pt-12">
       <JsonLd data={breadcrumbLd(locale, tn("home"), tn("family"), "family/")} />
         <SectionHeader
           title={t("title")}
@@ -69,9 +69,9 @@ export default async function FamilyPage({
 
       {/* Childhood Photo Gallery */}
       <Section className="bg-surface/30">
-        <h3 className="text-2xl font-bold mb-10">{t("photos_title")}</h3>
+        <h3 className="text-2xl font-bold mb-6 sm:mb-10">{t("photos_title")}</h3>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
           {childhoodPhotos.map((photo) => (
             <div key={photo.captionKey} className="group">
               <div className="overflow-hidden rounded-lg border border-border bg-surface aspect-square flex items-center justify-center">
@@ -91,13 +91,13 @@ export default async function FamilyPage({
 
       {/* Friends Testimonials */}
       <Section>
-        <h3 className="text-2xl font-bold mb-10">{t("friends_title")}</h3>
+        <h3 className="text-2xl font-bold mb-6 sm:mb-10">{t("friends_title")}</h3>
 
-        <div className="grid md:grid-cols-2 gap-8">
+        <div className="grid md:grid-cols-2 gap-5 sm:gap-8">
           {friends.map((friend) => (
             <div
               key={friend.key}
-              className="bg-surface border border-border rounded-lg p-8 hover:border-accent/30 transition-all"
+              className="bg-surface border border-border rounded-lg p-6 sm:p-8 hover:border-accent/30 transition-all"
             >
               <div className="flex items-center gap-5 mb-6">
                 <div className="shrink-0">

@@ -27,13 +27,13 @@ export default async function ProjectsPage({ params }: { params: Promise<{ local
   const tn = await getTranslations("nav");
 
   return (
-    <Section className="pt-32">
+    <Section className="!pt-8 sm:!pt-12">
       <JsonLd data={breadcrumbLd(locale, tn("home"), tn("projects"), "projects/")} />
       <SectionHeader title={t("title")} headline={t("headline")} subtitle={t("subtitle")} />
 
-      <div className="grid md:grid-cols-2 gap-8">
+      <div className="grid md:grid-cols-2 gap-5 sm:gap-8">
         {projectKeys.map((key) => (
-          <article key={key} className="group bg-surface border border-border rounded-lg p-8 hover:border-accent/30 transition-all flex flex-col">
+          <article key={key} className="group bg-surface border border-border rounded-lg p-5 sm:p-8 hover:border-accent/30 transition-all flex flex-col">
             <span className="self-start text-xs font-mono text-accent bg-accent/10 px-2.5 py-1 rounded">{t(`items.${key}.period`)}</span>
             <h2 className="mt-4 text-xl font-bold leading-snug group-hover:text-accent transition-colors">{t(`items.${key}.title`)}</h2>
             <p className="text-sm text-accent-light mt-1">{t(`items.${key}.client`)}</p>

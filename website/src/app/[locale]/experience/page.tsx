@@ -33,7 +33,7 @@ export default async function ExperiencePage({
   const studioUrl = kumokageUrl(locale);
 
   return (
-    <Section className="pt-32">
+    <Section className="!pt-8 sm:!pt-12">
       <JsonLd data={breadcrumbLd(locale, tn("home"), tn("experience"), "experience/")} />
       <SectionHeader
         title={t("title")}
@@ -41,7 +41,7 @@ export default async function ExperiencePage({
         subtitle={t("subtitle")}
       />
 
-      <div className="-mt-8 mb-12 flex flex-wrap gap-3">
+      <div className="mb-10 flex flex-wrap gap-3">
         <a
           href={RESUME_URL}
           className="inline-flex items-center gap-2 px-5 py-2.5 border border-border hover:border-accent/50 rounded-md text-sm font-medium transition-colors"
@@ -64,7 +64,7 @@ export default async function ExperiencePage({
         {/* Vertical line */}
         <div className="absolute left-0 md:left-8 top-0 bottom-0 w-px bg-gradient-to-b from-accent via-border to-transparent" />
 
-        <div className="space-y-12">
+        <div className="space-y-8 sm:space-y-12">
           {positionKeys.map((key, index) => (
             <div key={key} className="relative pl-8 md:pl-20">
               {/* Timeline dot */}

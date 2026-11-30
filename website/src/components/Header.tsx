@@ -2,7 +2,6 @@
 
 import { useTranslations } from "next-intl";
 import Link from "next/link";
-import { Seal } from "./Seal";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { LocaleSwitcher } from "./LocaleSwitcher";
@@ -27,15 +26,14 @@ export function Header() {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-background/85 backdrop-blur-md border-b border-border">
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16">
-          {/* Logo */}
+        <div className="flex items-center justify-between gap-2 h-16">
+          {/* Typographic wordmark */}
           <Link
             href={`/${locale}/`}
-            className="inline-flex items-center gap-2.5 font-display text-base font-semibold tracking-tight hover:text-accent transition-colors"
+            className="inline-flex items-center font-display text-[0.95rem] sm:text-base font-semibold tracking-tight whitespace-nowrap hover:text-accent transition-colors shrink-0"
             aria-label="Raffaele Sollecito — home"
           >
-            <Seal size={30} />
-            <span className="hidden sm:inline">Raffaele Sollecito</span>
+            Raffaele Sollecito
           </Link>
 
           {/* Desktop Nav */}
@@ -70,13 +68,13 @@ export function Header() {
           </div>
 
           {/* Mobile menu button */}
-          <div className="flex items-center gap-2 lg:hidden">
+          <div className="flex items-center gap-1 sm:gap-2 lg:hidden shrink-0">
             <ThemeToggle />
             <LocaleSwitcher />
             <button
               type="button"
               onClick={() => setMobileOpen(!mobileOpen)}
-              className="text-muted hover:text-foreground p-2"
+              className="text-muted hover:text-foreground p-1.5 sm:p-2 -mr-1.5"
               aria-label="Toggle menu"
               aria-expanded={mobileOpen}
             >
